@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main><h1>Student registration</h1><p>Rungta International Skills University</p>
+<form class="card" onsubmit="alert('Registration submitted!');return false">
+<label>Name<input type="text" required></label>
+<label>Email<input type="email" required></label>
+<label>Phone number<input type="tel" pattern="[0-9]{10}" title="10 digits" required></label>
+<label>Date of birth<input type="date" required></label>
+<p>Gender: <label><input type="radio" name="g" required> Male</label> <label><input type="radio" name="g"> Female</label> <label><input type="radio" name="g"> Other</label></p>
+<label>Course<select required><option value="">Select course</option><option>B.Tech CSE</option><option>BCA</option><option>B.Tech IT</option></select></label>
+<button type="submit">Submit</button></form>
+<div class="card"><h2>Students</h2><table><tr><th>Name</th><th>Roll no.</th><th>Course</th></tr><tr><td>Ankit Kumar</td><td>101</td><td>B.Tech CSE</td></tr><tr><td>Priya Sharma</td><td>102</td><td>BCA</td></tr><tr><td>Rahul Verma</td><td>103</td><td>B.Tech IT</td></tr></table></div></main>
+
+</body>
+</html>
